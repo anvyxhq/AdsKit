@@ -2,7 +2,7 @@
 
 A provider-agnostic advertising layer for iOS. `AdsCore` defines the abstraction — screens depend on a protocol, not on an ad SDK — so you can plug in Google Mobile Ads (or any network) behind it and toggle ads off for premium users.
 
-[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![Swift](https://img.shields.io/badge/Swift-6.2+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/iOS-16%2B-blue.svg)](https://developer.apple.com/ios/)
 [![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
@@ -16,7 +16,7 @@ A provider-agnostic advertising layer for iOS. `AdsCore` defines the abstraction
 ## Installation
 
 ```swift
-.package(url: "https://github.com/anvyxhq/AdsKit.git", branch: "main")
+.package(url: "https://github.com/anvyxhq/AdsKit.git", from: "2.1.0")
 ```
 
 ## Usage
@@ -45,7 +45,7 @@ the adapter (or the app) means the rest of your codebase only ever sees `AdsCore
 
 ## Requirements
 
-- iOS 16+ · Swift 5.9+
+- iOS 16+ · Swift 6.2+ (Xcode 26+)
 
 ## License
 
